@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard – Brainy Buddy</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="app" data-page="dashboard">
+<div class="shell hidden" id="page">
+<aside class="sidebar" id="sidebar" aria-label="Main navigation"></aside>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<div class="app-top"><div style="display:flex;align-items:center;gap:12px"><button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">☰</button><h2>Dashboard</h2></div>
+<div class="user-chip"><span class="user-name" id="userName"></span><span class="avatar" id="avatar">S</span></div></div>
+<main class="content">
+<div class="welcome"><h1>Welcome, <span id="welcomeName">Student</span></h1><p>Here is where your studies stand today.</p></div>
+<section class="stats" id="stats" aria-live="polite"></section>
+<section class="two">
+<div class="card panel"><h3>Upcoming tasks</h3><div id="upcoming"></div></div>
+<div class="card panel"><h3>Your subjects</h3><div id="subjects"></div></div></section>
+<nav class="quick" aria-label="Quick links">
+<a href="planner.html"><span class="q-i">📅</span>Study Planner<small>Add and track tasks</small></a>
+<a href="resources.html"><span class="q-i">📚</span>Learning Resources<small id="qResources">Find study material</small></a>
+<a href="colleges.html"><span class="q-i">🎓</span>College Explorer<small id="qColleges">Compare colleges</small></a>
+<a href="careers.html"><span class="q-i">🧭</span>Career Guidance<small id="qCareers">Explore careers</small></a></nav>
+</main>
+</div>
+</div>
+
+<script src="js/common.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

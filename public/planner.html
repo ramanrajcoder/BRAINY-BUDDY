@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Study Planner – Brainy Buddy</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/modules.css">
+</head>
+<body class="app module-page" data-page="planner">
+<div class="shell hidden" id="page">
+<aside class="sidebar" id="sidebar" aria-label="Main navigation"></aside>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<div class="app-top"><div style="display:flex;align-items:center;gap:12px"><button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">☰</button><h2>Study Planner</h2></div>
+<div class="user-chip"><span class="user-name" id="userName"></span><span class="avatar" id="avatar">S</span></div></div>
+<main class="content">
+<p class="bb-intro">Organise your subjects and tasks, track progress and stay on top of deadlines.</p>
+<section class="bb-stats" id="stats" aria-label="Task summary"></section>
+<div class="bb-page-actions"><button type="button" class="bb-btn bb-btn-primary" id="addTaskBtn">+ Add Task</button></div>
+<section class="bb-panel" aria-labelledby="subjHead">
+<h2 id="subjHead">Subjects</h2>
+<form class="bb-subject-form" id="subjectForm" novalidate>
+<input class="bb-input" id="subjectName" type="text" maxlength="100" placeholder="New subject name (e.g. Mathematics)" aria-label="New subject name">
+<button type="submit" class="bb-btn bb-btn-ghost" id="subjectBtn">Add Subject</button>
+</form>
+<div class="bb-field-error" id="subjectError" role="alert"></div>
+<div class="bb-chip-row" id="subjectChips" style="margin:8px 0 0"></div>
+</section>
+<div class="bb-toolbar">
+<input class="bb-input bb-search" id="search" type="search" placeholder="Search tasks..." aria-label="Search tasks">
+<select class="bb-select" id="subjectFilter" aria-label="Filter by subject"><option value="">All subjects</option></select>
+<button type="button" class="bb-btn bb-btn-ghost" id="clearBtn">Clear</button>
+</div>
+<div id="boardArea" aria-live="polite"></div>
+</main>
+</div>
+</div>
+<dialog class="bb-dialog" id="taskDialog" aria-labelledby="dialogTitle">
+<div class="bb-dialog-head"><h2 id="dialogTitle">Add Task</h2><button type="button" class="bb-dialog-close" id="dialogClose" aria-label="Close">&times;</button></div>
+<form class="bb-dialog-body" id="taskForm" novalidate>
+<div class="bb-form-error" id="formError" role="alert" hidden></div>
+<div class="bb-field"><label for="fTitle">Title *</label><input class="bb-input" id="fTitle" type="text" maxlength="200" required><div class="bb-field-error" id="eTitle"></div></div>
+<div class="bb-field"><label for="fDesc">Description</label><textarea class="bb-textarea" id="fDesc" maxlength="2000"></textarea></div>
+<div class="bb-field"><label for="fSubject">Subject *</label><select class="bb-select" id="fSubject" required></select><div class="bb-field-error" id="eSubject"></div></div>
+<div class="bb-field"><label for="fDue">Due date</label><input class="bb-input" id="fDue" type="date"></div>
+<div class="bb-field"><label for="fStatus">Status</label><select class="bb-select" id="fStatus"><option value="pending">Pending</option><option value="in_progress">In progress</option><option value="completed">Completed</option></select></div>
+<div class="bb-dialog-foot"><button type="button" class="bb-btn bb-btn-ghost" id="cancelBtn">Cancel</button><button type="submit" class="bb-btn bb-btn-primary" id="saveBtn">Save Task</button></div>
+</form>
+</dialog>
+<script src="js/common.js"></script>
+<script src="js/planner.js"></script>
+</body>
+</html>

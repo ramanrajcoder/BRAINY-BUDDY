@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Career Guidance – Brainy Buddy</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/modules.css">
+</head>
+<body class="app module-page" data-page="careers">
+<div class="shell hidden" id="page">
+<aside class="sidebar" id="sidebar" aria-label="Main navigation"></aside>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<div class="app-top"><div style="display:flex;align-items:center;gap:12px"><button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">☰</button><h2>Career Guidance</h2></div>
+<div class="user-chip"><span class="user-name" id="userName"></span><span class="avatar" id="avatar">S</span></div></div>
+<main class="content">
+<p class="bb-intro">Explore career paths, the skills they need and a step-by-step roadmap to get there.</p>
+<div class="bb-toolbar">
+<input class="bb-input bb-search" id="search" type="search" placeholder="Search careers or skills..." aria-label="Search careers">
+<select class="bb-select" id="skillFilter" aria-label="Filter by skill"><option value="">All skills</option></select>
+<button type="button" class="bb-btn bb-btn-ghost" id="clearBtn">Clear filters</button>
+</div>
+<p class="bb-result-count" id="count" aria-live="polite"></p>
+<div id="results" aria-live="polite"></div>
+</main>
+</div>
+</div>
+<dialog class="bb-dialog" id="careerDialog" aria-labelledby="careerTitle">
+<div class="bb-dialog-head"><h2 id="careerTitle">Career</h2><button type="button" class="bb-dialog-close" id="careerClose" aria-label="Close">&times;</button></div>
+<div class="bb-dialog-body" id="careerBody"></div>
+</dialog>
+<script src="js/common.js"></script>
+<script src="js/careers.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Root index.js is only for local development (npm start); Vercel uses api/index.js.
+/index.js
+/tests
+/node_modules
+.env

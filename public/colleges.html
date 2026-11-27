@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>College Explorer – Brainy Buddy</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/modules.css">
+</head>
+<body class="app module-page" data-page="colleges">
+<div class="shell hidden" id="page">
+<aside class="sidebar" id="sidebar" aria-label="Main navigation"></aside>
+<div class="scrim" id="scrim"></div>
+<div class="main">
+<div class="app-top"><div style="display:flex;align-items:center;gap:12px"><button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">☰</button><h2>College Explorer</h2></div>
+<div class="user-chip"><span class="user-name" id="userName"></span><span class="avatar" id="avatar">S</span></div></div>
+<main class="content">
+<p class="bb-intro">Find colleges by name, location or course and check eligibility at a glance.</p>
+<div class="bb-toolbar">
+<input class="bb-input bb-search" id="search" type="search" placeholder="Search colleges..." aria-label="Search colleges">
+<select class="bb-select" id="locationFilter" aria-label="Filter by location"><option value="">All locations</option></select>
+<select class="bb-select" id="courseFilter" aria-label="Filter by course"><option value="">All courses</option></select>
+<button type="button" class="bb-btn bb-btn-ghost" id="clearBtn">Clear filters</button>
+</div>
+<p class="bb-result-count" id="count" aria-live="polite"></p>
+<div id="results" aria-live="polite"></div>
+</main>
+</div>
+</div>
+
+<script src="js/common.js"></script>
+<script src="js/colleges.js"></script>
+</body>
+</html>
